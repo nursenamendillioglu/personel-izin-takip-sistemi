@@ -224,3 +224,6 @@ __marimo__/
 
 # Proje veri dosyalari
 data/*.json
+
+*.tmp
+veri/
